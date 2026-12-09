@@ -1,0 +1,48 @@
+@ApiFinal_HostAddress = http://localhost:5216
+
+GET {{ApiFinal_HostAddress}}/users
+X-Api-Key: my-super-secret-api-key-123
+###
+GET {{ApiFinal_HostAddress}}/user/1
+X-Api-Key: my-super-secret-api-key-123
+
+###
+GET {{ApiFinal_HostAddress}}/unauthorized
+
+
+###
+GET {{ApiFinal_HostAddress}}/getError
+
+
+
+###
+POST {{ApiFinal_HostAddress}}/add
+X-Api-Key: my-super-secret-api-key-123
+Content-Type: application/json
+
+{
+    "FullName" : "jgj",
+    "Title" : "sdfsdf",
+    "Email" : "sdfsdf"
+}
+
+###
+PUT {{ApiFinal_HostAddress}}/update/1
+X-Api-Key: my-super-secret-api-key-123
+Content-Type: application/json
+
+{
+    "Id" : 1,
+    "FullName" : "sdfsdf",
+    "Title" : "ggg",
+    "Email" : "dfd@.lol"
+}
+
+
+
+
+###
+DELETE  {{ApiFinal_HostAddress}}/delete/2
+X-Api-Key: my-super-secret-api-key-123
+
+
